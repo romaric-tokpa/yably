@@ -1,0 +1,157 @@
+/* ============================================================
+   BEMITIAN SA — Système d'identité visuelle
+   Orange terrassement + Anthracite · institutionnel & sobre
+   ============================================================ */
+
+:root {
+  /* Encre / anthracite */
+  --ink: #14171A;
+  --anthracite: #1C2025;
+  --anthracite-2: #262B31;
+  --anthracite-3: #353B43;
+
+  /* Orange terrassement */
+  --orange: #E2541A;
+  --orange-deep: #B53D0F;
+  --orange-bright: #F26A2C;
+  --orange-tint: #F6D8C6;
+
+  /* Béton / acier (gris chauds) */
+  --steel: #6C737B;
+  --steel-2: #9AA0A6;
+  --concrete-100: #F5F3EF;
+  --concrete-200: #E9E5DD;
+  --concrete-300: #D6D1C7;
+  --paper: #FBFAF6;
+  --white: #FFFFFF;
+
+  /* Hi-vis (usage sécurité, très parcimonieux) */
+  --hivis: #F2C200;
+
+  --line: rgba(20,23,26,0.12);
+  --line-soft: rgba(20,23,26,0.07);
+  --line-on-dark: rgba(255,255,255,0.14);
+
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --maxw: 1240px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+::selection { background: var(--orange); color: #fff; }
+
+/* ---------- Layout ---------- */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 48px; }
+
+.section { padding: 104px 0; border-top: 1px solid var(--line); }
+.section--flush { border-top: none; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--orange-deep);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 26px;
+}
+.eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 2px;
+  background: var(--orange);
+}
+.eyebrow .num { color: var(--steel); }
+
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; margin: 0; letter-spacing: -0.01em; }
+
+.section-title {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  max-width: 18ch;
+}
+.section-lede {
+  font-size: 18px;
+  color: var(--steel);
+  max-width: 60ch;
+  margin: 22px 0 0;
+  line-height: 1.6;
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--steel);
+}
+
+/* ---------- Logo wordmark ---------- */
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 0.9;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.wordmark .sa { font-weight: 600; color: var(--orange); }
+
+/* ---------- Buttons / chips ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-display); font-weight: 700;
+  font-size: 14px; letter-spacing: 0.02em;
+  padding: 14px 22px; border: none; cursor: pointer;
+  text-decoration: none; text-transform: uppercase;
+}
+.btn--orange { background: var(--orange); color: #fff; }
+.btn--ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+.btn--ghost-light { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.4); }
+
+/* ---------- Generic tiles ---------- */
+.tile {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+/* hatch placeholder for photos */
+.ph {
+  position: relative;
+  background:
+    repeating-linear-gradient(45deg, var(--concrete-200) 0 10px, var(--concrete-100) 10px 20px);
+  display: grid; place-items: center;
+  color: var(--steel);
+}
+.ph::after {
+  content: attr(data-label);
+  font-family: var(--font-mono);
+  font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+  background: var(--paper); padding: 5px 10px; border: 1px solid var(--line);
+  color: var(--steel);
+}
+.ph--dark {
+  background:
+    repeating-linear-gradient(45deg, #20242A 0 10px, #191C21 10px 20px);
+}
+.ph--dark::after { background: var(--anthracite); border-color: var(--line-on-dark); color: var(--steel-2); }
