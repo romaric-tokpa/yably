@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — BEMITIAN SA</title>
+<meta name="description" content="Contactez BEMITIAN SA à Abidjan pour vos projets de VRD, terrassement, assainissement et viabilisation. Demande de devis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="contact">
+
+<div id="site-header"></div>
+
+<header class="pagehead">
+  <div class="pagehead__in">
+    <div class="crumb"><a href="Accueil.html">Accueil</a><span class="sep">/</span><span class="cur">Contact</span></div>
+    <p class="kick">Contact</p>
+    <h1>Parlons de <em>votre projet.</em></h1>
+    <p class="pagehead__lede">Décrivez-nous votre besoin en terrassement, voirie ou viabilisation : nous revenons vers vous avec une proposition et un devis.</p>
+  </div>
+</header>
+
+<section class="contact light-bg section-pad">
+  <div class="s-wrap">
+    <div class="contact__grid">
+      <div class="reveal">
+        <p class="kick light">Nos coordonnées</p>
+        <h2 class="h-sec">Une équipe joignable.</h2>
+        <p class="contact__lede">Du lundi au vendredi, nos équipes répondent à vos demandes et organisent une visite de site si nécessaire.</p>
+        <div class="contact__coord">
+          <a href="tel:+22500000000"><span class="k">Téléphone</span><span class="v">+225 00 00 00 00</span></a>
+          <a href="mailto:contact@bemitian.ci"><span class="k">E-mail</span><span class="v">contact@bemitian.ci</span></a>
+          <div><span class="k">Adresse</span><span class="v">Abidjan, Côte d'Ivoire<br>Zone — à compléter</span></div>
+          <div><span class="k">Horaires</span><span class="v">Lun – Ven · 8h – 18h</span></div>
+        </div>
+      </div>
+      <div class="reveal" data-d="1">
+        <form class="form" id="form" novalidate>
+          <div class="form__fields">
+            <div class="form__row">
+              <div class="field"><label for="nom">Nom complet</label><input type="text" id="nom" name="nom" required><span class="msg">Indiquez votre nom.</span></div>
+              <div class="field"><label for="org">Société / organisme</label><input type="text" id="org" name="org"></div>
+            </div>
+            <div class="form__row">
+              <div class="field"><label for="email">E-mail</label><input type="email" id="email" name="email" required><span class="msg">E-mail invalide.</span></div>
+              <div class="field"><label for="tel">Téléphone</label><input type="tel" id="tel" name="tel"></div>
+            </div>
+            <div class="field"><label for="type">Type de projet</label><select id="type" name="type"><option value="">Sélectionner…</option><option>VRD</option><option>Terrassement</option><option>Assainissement</option><option>Enrobés &amp; macadams</option><option>Viabilisation</option><option>Bâtiment</option><option>Autre</option></select></div>
+            <div class="field"><label for="msg">Votre message</label><textarea id="msg" name="msg" required></textarea><span class="msg">Décrivez votre besoin.</span></div>
+            <button type="submit" class="form__submit">Envoyer ma demande</button>
+          </div>
+          <div class="form__ok">Merci — votre demande a bien été envoyée. Nous vous recontactons rapidement.</div>
+        </form>
+      </div>
+    </div>
+    <div class="map-ph reveal" style="margin-top:64px"><span>Carte · localisation — Abidjan</span></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="charte.js"></script>
+<script src="partials.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
