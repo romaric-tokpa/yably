@@ -19,6 +19,11 @@ python3 -m http.server 8000
 | Fichier        | Rôle                                                            |
 |----------------|-----------------------------------------------------------------|
 | `Accueil.html` | Page d'accueil (héro, chiffres, services, à propos, réalisations, CTA) |
+| `Services.html` | Les 6 métiers détaillés + méthode en 4 étapes                  |
+| `Realisations.html` | Galerie de chantiers filtrable par domaine                 |
+| `A-propos.html` | Histoire, parcours, valeurs et zone d'intervention             |
+| `Moyens.html`  | Capacités, sécurité et parc matériel                            |
+| `Contact.html` | Coordonnées, formulaire validé et localisation                  |
 | `brand.css`    | Tokens de marque (couleurs, typographies)                       |
 | `site.css`     | Styles du site vitrine                                          |
 | `charte.js`    | Générateur du symbole logo « Niveaux serré » (SVG)             |
@@ -34,6 +39,6 @@ Le contenu est en placeholder crédible. Avant mise en ligne, remplacer :
 - Numéro WhatsApp : variable `WA_NUMBER` dans `partials.js`.
 - Photos de chantiers (placeholders `.ph-img`).
 
-> Périmètre : seule la page **Accueil** est implémentée. Les liens de
-> navigation vers les autres pages (Services, Réalisations, À propos, Moyens,
-> Contact) pointent vers des fichiers non encore créés.
+> Périmètre : les 6 pages du site vitrine (Accueil, Services, Réalisations,
+> À propos, Moyens, Contact) sont implémentées et entièrement navigables
+> entre elles via l'en-tête, le pied de page et les boutons CTA partagés.
